@@ -1,0 +1,26 @@
+Channel ,Gender,Sum of Qty
+Ajio,Men,1
+,Women,1
+,Share,100%
+Ajio Total,,3
+Amazon,Men,2
+,Women,6
+,Share,33%
+Amazon Total,,8.333333333
+Flipkart,Men,1
+,Women,5
+,Share,20%
+Flipkart Total,,6.2
+Meesho,Share,#DIV/0!
+Meesho Total,,#DIV/0!
+Myntra,Women,1
+,Share,0%
+Myntra Total,,1
+Nalli,Men,1
+,Women,1
+,Share,100%
+Nalli Total,,3
+Others,Women,2
+,Share,0%
+Others Total,,2
+Grand Total,,#DIV/0!
